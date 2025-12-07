@@ -1,0 +1,69 @@
+.resume-canvas {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+}
+
+.resume-header h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.resume-header .designation {
+  font-size: 16px;
+  color: #333;
+}
+
+.resume-header .summary {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.contact-info p {
+  font-size: 12px;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.resume-section h3 {
+  font-size: 16px;
+  font-weight: bold;
+  border-bottom: 1px solid #333;
+  margin-top: 15px;
+  padding-bottom: 8px;
+}
+.tags {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px; /* spacing between tags */
+}
+
+.tags span {
+  background-color: #eee;
+  color: #333;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  display: flex;           
+  align-items: center;     
+  justify-content: center; 
+  line-height: 1;
+}
+
+
+.edu-item, .project-item, .intern-item {
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+
+.degree {
+  font-weight: bold;
+}
+
